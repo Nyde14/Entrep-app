@@ -1,0 +1,103 @@
+#loginform{
+    position: fixed;
+    top:0;
+    
+    opacity: 80%;
+    width:93%;
+    height: 100%;
+    
+    padding: 20px;
+    
+    border-radius: 20px;
+    background-image: linear-gradient(to bottom, #0053ed, #ffffff)
+    
+}
+#logo{
+    position: fixed;
+    display:block;
+    border-radius: 50%;
+    left: 32.5%;
+    border: 2px solid black;
+    width: 35%;
+    height: auto;
+    background-color: white;
+    
+}
+#email{  
+    position:relative;
+    top:30%;
+    
+    padding: 5px;
+    
+    width:100%;    
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    color: #444;
+    font-size: 3em;
+}
+#password{
+    position:relative;
+    top:30.5%;
+    width:100%; 
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    color: #444;
+    font-size: 3em;;
+}
+#forgot{
+    text-decoration: none;
+}
+#register{
+    text-decoration: none;
+}
+#loginbtn{
+    position:relative;
+    top:31%;
+    width:100%;
+    margin-left: 5px;
+    height: 7.5%;
+    background-color: #51dd56;
+    border: none;
+    color: white;
+    padding: 10px 24px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 3em;
+    margin-top: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#forgot{
+    position:relative;
+    top:30.75%;
+    color:#ffffff;
+    font-size:2em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#register{
+    position:fixed;
+    bottom: 1%;
+    left: 7%;
+    
+    
+    
+    background-color: transparent;
+    border:none;
+    color: #28a9ff;
+    
+    text-align: center;
+    text-decoration: none;
+    ;
+    font-size: 24px;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    align-items: center;
+}
+   

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <policy-directive> <policy-directive></policy-directive>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Main Page</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <link rel="stylesheet" href="RegisterPage.css" />
+        <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self' http://127.0.0.1:5500;">
+    
+
+    </head>
+    <body>
+        
+        <Div id="background">
+            <Div id="logo">
+                
+                
+            </Div>
+            <h1 id="Title">Register for a Loan</h1>
+            <form id="RegisterForm">
+            <p id="NameLabel" class="label">Name</p>
+            <input type="text" id="fullname" placeholder="Full Name" class="textbox" required/>
+            <p id="EmailLabel" class="label">E-mail</p>
+            <input type="text" id="Emailreg" placeholder="E-mail" class="textbox"required/>
+            <p id="ContactLabel" class="label">Contact Number</p>
+            <input type="number" id="contactnumber" placeholder="Contact Number" class="textbox"required/>
+            <p id="LoanTypeLabel" class="label">Loan Type</p>
+            <select for="loan type" id= "LoanType" class="textbox" required> Choose Loan Type
+                <option value="Personal Loan"class="loanoption">Personal Loan</option>
+                <option value="Car Loan"class="loanoption">Car Loan</option>
+                <option value="Student Loan"class="loanoption">Student Loan</option>
+                <option value="Credit Card Loan"class="loanoption">Credit Card Loan</option>
+                <option value="Payday Loan"class="loanoption">Payday Loan</option>
+                <option value="Mortgage"class="loanoption">Mortgage</option>
+                <option value="Home Equity Loan"class="loanoption">Home Equity Loan</option>
+                <option value="HELOC"class="loanoption">HELOC</option>
+                <option value="Commercial Mortgage"class="loanoption">Commercial Mortgage</option>
+                <option value="Construction Loan"class="loanoption">Construction Loan</option>
+                <option value="Business Loan"class="loanoption">Business Loan</option>
+            </select>
+            <p id="LoanAmountLabel" class="label">Loan Amount</p>
+            
+            <input type="number" id="LoanAmount" placeholder="Loan Amount" class="textbox"required/>
+            <p id="IncomeProofLabel" class="label">Income Proof</p>
+            <p id="IncomeProofDesc" class="labeldesc">Picture of Business Permits, Certificate of employment and etc...</p>
+            <input type="file" id="IncomeProof" name="filename"required/>
+            <p id="CredithistoryLabel" class="label">Credit History</p>
+            <p id="CredithistoryDesc" class="labeldesc">Picture of Credit Report</p>
+            <input type="file" id="Credithistory" required/>
+            <p id="GovernmentIDLabel" class="label">Government ID</p>
+            <p id="GovernmentIDDesc" class="labeldesc">Picture of any valid Government ID</p>
+            <input type="file" id="GovernmentID" name="filename"required/>
+            <p id="ResidencyProofLabel" class="label">Residency Proof</p>
+            <p id="ResidencyProofDesc" class="labeldesc">Picture of any valid document with visible address</p>
+            <input type="file" id="ResidencyProof" name="filename"required/>
+            <p id="LoanPurposeLabel" class="label">Loan Purpose</p>
+            <input type="text" id="LoanPurpose" placeholder="Loan Purpose" class="textbox"required/>
+            <button id="SubmitButton" type="submit">Submit Application</button>
+            </form>
+            
+            
+            
+        </Div>
+        <script src="RegisterPage.js" Content-Security-Policy: default-src='none'; script-src='unsafe-inline';></script>   
+    </body>
+</html>
